@@ -1,0 +1,189 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\titlespacing*{\section} % For \section spacing
+{0pt}{10pt}{10pt} % {left}{before}{after}
+
+%\setlist[itemize]{topsep=3pt, partopsep=1pt, itemsep=3pt, parsep=1pt}
+
+%\usepackage{helvet} % or replace with another package
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\large{
+    \textbf{#1}{: #2 \vspace{-2pt} }
+  }
+}
+
+\newcommand{\titleSubheading}[5]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \large\textbf{#1} {\textbar} \textit{#2} & \textit{#3} \\  % First row: Job title | Skills, Location
+      \textit{\small#4} & \textit{\small#5} \\  % Second row: Company, Dates
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \large\textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{\textbf{#1}} {\textbar} \textit{\small #2}}
+
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\Huge Yanni Alevras}} & Email : \href{mailto:yanni.alevras@mail.utoronto.ca}{yanni.alevras@mail.utoronto.ca}\\
+  \href{http://www.linkedin.com/in/yanni-alan-alevras/}{http://www.linkedin.com/in/yanni-alan-alevras} & Mobile : 416-262-3411 \\
+  {{Address: 15 Major Street 2nd Floor Unit, Toronto, ON, Canada, M5S 2K9}} \\
+\end{tabular*}
+
+%--------PROGRAMMING SKILLS------------
+\section{Skills}
+  \resumeSubHeadingListStart
+    \resumeSubItem{Languages}
+      {C/C++, Python, Nios II Assembly, MATLAB, Verilog, LaTeX, JavaScript, HTML/CSS}
+    \resumeSubItem{Technologies}
+      {Git, Svn, Bash, Linux, ROS2, React, Pytorch, GNU Radio, Altium, Quartus, Docker, Fullstack Dev.}
+  \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------------
+\vspace{-3pt}
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Toronto}{Toronto, Ontario}
+      {BASc in Computer Engineering, Minors in Artificial Intelligence and Robotics}{Sep. 2022 -- Apr. 2026}
+    \resumeItemListStart
+      \resumeItem{\small Relevant Courses}
+        {\small Operating Systems, Algorithms and Data Structures, Probability, Control Systems, Computer Networks, Intro to AI, Deep Learning, Neural Bioelectricity, Physiological Control Systems, Software Design}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------------
+\vspace{-10pt}
+\begin{comment}
+\end{comment}
+  %-----------EXPERIENCE-----------------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+  \titleSubheading
+    {Embedded Software Developer / AI Inference Specialist}{C, Bash, Linux, Svn}{Guelph, Ontario}
+    {Connect Tech Inc.}{May 2024 - August 2024}
+    {\begin{itemize}\normalsize
+      \setlength\itemsep{0em}
+      \setlength\parskip{0em}
+      \item Developed Board Support Packages (BSP) and \textbf{device trees} for camera support on NVIDIA Jetson products in Jetpack 5 and 6 for compatibility with Connect Tech's carrier boards.
+      \item Contributed to the MLCommons MLPerf AI Inference Working Group, to test and validate \textbf{AI benchmarks} and proofread submissions from various companies.
+      \item Updated \textbf{camera drivers} to support new Jetpack versions, created camera support patches for clients, and implemented Jetson encryption for \textbf{data security}.
+    \end{itemize}}
+
+\resumeSubHeadingListEnd
+
+\section{Extracurricular Experience}
+\resumeSubHeadingListStart
+
+  \titleSubheading
+    {Power and RF Team Member}{GNU Radio, Altium}{Toronto, Ontario}
+    {University of Toronto Aerospace Team - Space Systems Division}{Sep 2023 - Present}
+    {\begin{itemize}\normalsize
+      \setlength\itemsep{0em}
+      \setlength\parskip{0em}
+      \item Designing \textbf{digital signal processing} operations for a ground station to manage uplink/downlink operations for image data from a cube satellite using the SATLAB SRS4 transceiver and GNU Radio on a BladeRF SDR.
+      \item Developed a multiplexer PCB in Altium for the on-board solar \textbf{power distribution system} of the satellite.
+    \end{itemize}}
+
+  \titleSubheading
+    {Robotic Arm Team Member}{ROS2, Python, C, Altium}{Toronto, Ontario}
+    {Robotics for Space Exploration}{Sep 2022 - Present}
+    {\begin{itemize}\normalsize
+      \setlength\itemsep{0em}
+      \setlength\parskip{0em}
+      \item Implementing pathfinding algorithms to enhance the robotic arm's navigation using point clouds in ROS.
+      \item Developing a behavior tree model to automate control and optimize movement decisions for the robotic arm.
+      \item Designed and created PCB boards to configure limit switches for a Mars Rover ensuring reliablibe operation.
+    \end{itemize}}
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://github.com/nbiancolin/fungafinder}{FungaFinger: Deep Learning Mushroom Species Classification}}{Python, PyTorch, AI}
+      {\begin{itemize}[itemsep=0em, topsep=0pt, left=14pt]\normalsize
+      \setlength\itemsep{0em}
+      \setlength\parskip{0em}
+      \item Developed image classification neural network to identify 10 mushroom genera achieving an \textbf{81.4\%} accuracy.
+      \item Processed and augmented a dataset using PyTorch by grouping species into genera and applying flips, rotations, Gaussian noise, and random erasing to increase the training dataset size.
+     \item Integrated a convolutional layer using AlexNet and three fully-connected layers with dropout and weight decay techniques to enhance model specificity and prevent overfitting, improving validation and testing performance.
+      \end{itemize}}
+    \resumeSubItem{\href{https://github.com/yalevras/trailblazer}{Trailblazer: GIS Project}}{C++, OpenGL, Git, Unix/Linux, XML, GTK}
+      {\begin{itemize}[itemsep=0em, topsep=0pt, left=14pt]\normalsize
+        \setlength\itemsep{0em}
+        \setlength\parskip{0em}
+        \item Created a mapping application using OpenStreetMap API with C++ and OpenGL.
+        \item Developed the front-end UI and backend map \textbf{database management }organizing vectors of map features.
+        \item Implemented \textbf{pathfinding algorithms} for optimal multi-destination route calculation (A*, Greedy, Two-Opt, Simulated Annealing).
+      \end{itemize}}
+
+  \resumeSubHeadingListEnd
+
+
+%
+\end{document}
